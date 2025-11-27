@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Edad</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Datepicker CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/js-datepicker/dist/datepicker.min.css">
+
+    <!-- Datepicker JS -->
+    <script src="https://cdn.jsdelivr.net/npm/js-datepicker/dist/datepicker.min.js"></script>
+
+    <!-- Luxon -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/luxon/3.4.3/luxon.min.js"></script>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Calculadora de Edad</h1>
+        <p class="sub">Selecciona tu fecha de nacimiento</p>
+
+        <form id="ageForm">
+            <div class="input-group">
+                <input type="text" id="birthdate" placeholder="Selecciona una fecha" readonly>
+            </div>
+
+            <button type="submit">Calcular Edad</button>
+        </form>
+
+        <div id="result" class="result-box"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
